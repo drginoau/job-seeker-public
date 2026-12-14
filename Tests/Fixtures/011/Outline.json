@@ -1,0 +1,38 @@
+{
+  "job_title": "Graduate Civil Engineer",
+  "company": "Example City Council",
+  "requirements": [
+    "Tertiary degree in civil engineering or a related discipline",
+    "Current Working with Children Check and a Victorian driver licence",
+    "Prepare technical notes, drawings and specifications",
+    "Collect data and write a short technical analysis",
+    "Support planning and delivery of drainage and local roads",
+    "Communicate clearly and work with other council staff"
+  ],
+  "skills": [
+    {
+      "name": "Civil infrastructure planning and delivery",
+      "bullet": "At Harbourline, I drafted a practice feasibility note for a town bypass and listed the drawings still missing. I also helped a sample council assemble a tender pack for a water main, including the returnable schedule. I sat in on a sample footbridge meeting and wrote the minutes, including the decisions and the next site date."
+    },
+    {
+      "name": "Data collection and technical analysis",
+      "bullet": "During a student research project, I logged load readings from a small set of timber samples and filed each reading against the joint detail. I built a spreadsheet that turned those readings into charts and a short comparison table. The charts showed which sample joint moved least under the same practice load."
+    },
+    {
+      "name": "Teamwork and communication",
+      "bullet": "At my last company, I worked with the office coordinator on a shared document checklist for practice jobs. I also wrote short site notes so the next person could see what had been measured. I drafted a sample quote letter that the team could copy for an internal exercise."
+    }
+  ],
+  "strongest": {
+    "name": "Using AI to reduce costs and improve efficiency",
+    "bullet": "I built a sample spreadsheet that copied lengths from a marked-up drawing into a take-off sheet. I also added a practice timesheet and a client follow-up list to the same workbook. These sheets let one person check two practice packages in an afternoon, which cuts repeat typing on routine tasks."
+  },
+  "degree": "Bachelor of Engineering (Civil)",
+  "school": "Example State University",
+  "name": "Alex Example",
+  "city": "Sampleton VIC",
+  "job_no": "011",
+  "date": "1 March 2024",
+  "contribute_sentence": "Routine notes, quantity checks and meeting minutes can be drafted faster with a simple workbook, which saves time on repeat admin. I can set up that kind of workbook for Example City Council.",
+  "visa": "full working rights"
+}

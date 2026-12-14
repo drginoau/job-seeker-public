@@ -1,0 +1,57 @@
+From: SEEK Jobs <jobalerts@seek.com.au>
+To: applicant@example.com
+Subject: Your daily SEEK job alert (fictional test)
+Message-ID: <seek-test-9001@example.com>
+Date: Wed, 18 Nov 2026 06:10:00 +1100
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6382844964858401311=="
+
+--===============6382844964858401311==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Your SEEK Job Alert — fictional test mail.
+
+--===============6382844964858401311==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<body>
+<p>Your SEEK Job Alert =E2=80=94 fictional test mail, not a real alert.</p>
+<table>
+  <tr>
+    <td><a href=3D"https://www.seek.com.au/job/90000001">Graduate Accountant<=
+/a></td>
+    <td>Northbrook Finance Pty Ltd</td>
+    <td>Melbourne VIC 3000</td>
+  </tr>
+  <tr>
+    <td><a href=3D"https://www.seek.com.au/job/90000002">Graduate Accountant<=
+/a></td>
+    <td>Harbour Ledger Pty Ltd</td>
+    <td>Sydney NSW 2000</td>
+  </tr>
+  <tr>
+    <td><a href=3D"https://www.seek.com.au/job/90000003">Junior Engineer</a><=
+/td>
+    <td>Already Applied Demo Co</td>
+    <td>Melbourne VIC</td>
+  </tr>
+  <tr>
+    <td><a href=3D"https://www.seek.com.au/job/90000004">Junior Engineer</a><=
+/td>
+    <td>Rejected Demo Co</td>
+    <td>Melbourne VIC</td>
+  </tr>
+</table>
+<!-- Duplicate of the first job, must be dropped by dedupe -->
+<p><a href=3D"https://www.seek.com.au/job/90000001">Graduate Accountant</a></=
+p>
+</body>
+</html>
+
+--===============6382844964858401311==--

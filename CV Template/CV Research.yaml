@@ -1,0 +1,120 @@
+# Sample academic CV. Edit text here, then: python3 Render.py "CV Research.yaml" "out/CV Research.pdf"
+# Allowed per-job edits: summary text, order of skill items within a line,
+# order of bullets inside an experience, skills_under_summary flag.
+# This file is fictional example data (Alex Example). Replace it with your own CV.
+name: Alex Example
+contact: Melbourne | 0400 000 000 | alex.example@example.com
+quirks:
+  contact_x: 186.70
+  name_x: 252.77
+  nudge:
+    Industrial Experience: 0.24
+    Skill: 0.48
+    Reference: -0.48
+    Teaching Assistant/bullets: -0.48
+    Master of Engineering in Civil Engineering (Coursework)/bullets: -0.96
+skills_under_summary: false
+
+summary: >-
+  Graduate civil engineer with a sample research project on timber footbridge monitoring,
+  plus practice work on take-off workbooks and small public drawings. Combines a short lab
+  series, a teaching-software model, and spreadsheet charts. Experienced in finishing routine
+  checks faster with a sample workbook (Point 1 in Northwind) and a replaceable lab panel
+  (Point 3 in Research).
+
+sections:
+- title: Academic Experience
+  entries:
+  - org: Sample Research Project
+    role: Timber Footbridge Monitoring
+    dates: Aug 2019 – Dec 2022
+    bullets:
+    - Designed a sample timber footbridge deck and logged load readings from a small lab series; built a spreadsheet to chart deflection and wrote a short note on which joint detail moved least.
+    - Fitted a simple curve in a spreadsheet so a practice design table could be read off three load cases.
+    - Proposed a sample fuse panel. When the practice model reached its limit, only that panel was swapped, which shortened the lab reset.
+    - Ran a small frame model in a teaching copy of structural software and checked the hand calc against the model on two load cases.
+    - Wrote a one-page capacity note that matched the lab readings closely enough for a class demo.
+    - text: Wrote two sample notes for a student poster session.
+      metrics: word
+      subs:
+      - '**Example, A.**, & Sample, B. (2019). A short note on sample timber joints. *Structures*.'
+      - '**Example, A.** (2020). Sample charts for a teaching footbridge model. *Construction and Building Materials*.'
+  - org: Master Capstone Project
+    metrics: word
+    role: Sample Indoor Map
+    dates: Jun 2017 – Nov 2017
+    bullets:
+    - Built a sample indoor map for one floor of a teaching building and checked it against a walked route.
+  - org: Bachelor Studio Project
+    metrics: word
+    role: Sample Bridge Model
+    dates: Feb 2015 – Nov 2015
+    bullets:
+    - Drew a sample three-span footbridge, marked a fictional crack on one pier, and added a short maintenance note.
+- title: Industrial Experience
+  entries:
+  - org: Northwind Construction
+    role: Graduate Engineer
+    dates: Jan 2024 – Jun 2024
+    bullets:
+    - Built a sample Python workbook for practice take-offs that copied marked-up lengths into a sheet and left time for a short review on each practice package.
+    - Added sample sheets for a timesheet, a filing checklist, and a client follow-up list used only on internal practice jobs.
+    - Prepared practice estimates, a materials list, a subcontractor schedule, and a sample site sketch for a fictional depot shed.
+  - org: Example State University
+    metrics: word
+    role: Teaching Assistant
+    dates: Mar 2022 – Jun 2022
+    bullets:
+    - Ran a sample lab intro on timber joints for a class of undergraduate students and marked a short worksheet.
+- title: Education
+  entries:
+  - org: Example State University
+    metrics: word
+    role: Doctor of Philosophy in Civil Engineering
+    dates: Aug 2019 – Dec 2022
+    bullets:
+    - Held a sample postgraduate stipend.
+    - Received a sample faculty commendation for a student poster.
+  - org: Sample Technical College
+    metrics: word
+    role: Master of Engineering in Civil Engineering (Coursework)
+    dates: Feb 2017 – Nov 2018
+    bullets:
+    - Finished the sample coursework with a distinction average.
+    - Received a sample coursework award.
+  - org: Riverbank Institute
+    metrics: word
+    role: Bachelor of Engineering in Civil Engineering
+    dates: Feb 2013 – Nov 2016
+    bullets:
+    - Finished the sample degree with a credit average.
+    - Received a sample merit note in the 2015 teaching year.
+    - Received a sample institute prize for a studio drawing.
+- skills
+- title: Reference
+  text: Available upon request.
+skills:
+  title: Skill
+  lines:
+  - label: Software
+    items:
+    - ABAQUS
+    - ANSYS (LS-DYNA)
+    - AutoCAD
+    - Microsoft Office
+    - MIDAS Civil
+    - SAP2000
+    - Shapr3D
+    - Strand7
+  - label: Programming
+    items:
+    - AutoLISP
+    - MATLAB
+    - Python
+    - Swift
+    - VBA (Excel)
+  - label: Others
+    items:
+    - full VIC driver licence
+    - Working with Children Check (WWCC)
+    - full working rights

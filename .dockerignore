@@ -1,0 +1,13 @@
+.git
+.venv
+__pycache__
+*.pyc
+.DS_Store
+Dist/
+Data/
+Profile/
+Promo/
+Tests/
+Config/Config.yaml
+Server/Keys.json
+Server/.mail_config.json

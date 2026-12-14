@@ -1,0 +1,65 @@
+# This is a config template. Do not treat the comments as already chosen values.
+
+# Language for talking with the user: zh (Simplified Chinese) or en (English)
+# This only controls how the assistant speaks and which wording to use.
+# The tracker stays in English. Application materials follow the language of the role.
+language: ""
+
+# Target roles (at most 10, written as full English titles), for example:
+#   - Graduate Accountant
+#   - Junior Software Engineer
+#   - Junior Data Analyst
+#   - Product Analyst
+target_roles: []
+
+# Platforms to use, for example SEEK, LinkedIn, Indeed
+platforms: []
+
+# Inbox that receives job-alert and recommended-job emails from the platforms above
+connected_email: ""
+
+# Email used to apply for jobs and to create accounts
+application_email: ""
+
+# Whether outreach is enabled
+outreach_enabled: true
+
+# LinkedIn outreach method (used only when outreach_enabled is true)
+# connect: no InMail; send a connection request first, then wait to be told it was accepted before messaging
+# self: the user has InMail and can message directly
+# author: email the author to open a 2-month LinkedIn Sales Navigator free trial (50 InMails a month)
+linkedin_inmail: ""
+
+# When the option is author, send the email to the author at this address. The assistant saves a draft in the inbox connected at init and does not send it
+author_email: you@example.com
+
+# City and discipline for outreach (optional). If omitted, the city is read from Profile/Job Filters.md, and the discipline is inferred from the job title and target_roles
+# outreach_city: Sydney
+# outreach_discipline: software
+
+# Outreach contact requirements
+outreach_contact_requirements: |
+  Fixed rules (do not change): do not contact HR or recruiters; at most 2 contacts per company.
+  Default rules (the user may change these): first the contact named in the ad or the direct manager, then the local-office lead in the same discipline, then a local Principal or Associate or a department head one level up; at companies of 200 people or fewer (and when headcount is unknown), a GM, MD, or director is allowed. At most 2 people per company. When there is no public email, default to LinkedIn.
+
+# Optional folder of your own Arial files for CV PDFs (Arial.ttf, Arial Bold.ttf, Arial Italic.ttf).
+# If unset, CVs use Helvetica. Same setting as the JOB_SEEKER_FONT_DIR environment variable.
+# cv_font_dir: "~/Fonts"
+
+# Optional folder where unified output shortcuts are saved (e.g. ~/Desktop)
+shortcut_dir: ""
+
+# Schedule (this is the default: run every day, and each time read job emails from 00:00 to 23:59 on the previous day)
+# In step 9 the assistant sets this up: prefer a built-in scheduler; otherwise python "Skills/1 Manager/Scripts/SetupSchedule.py" --apply
+# During init, tell the user this default first, then ask whether they want to change it
+schedule:
+  enabled: true
+  time: "06:15"
+  days:
+    - Mon
+    - Tue
+    - Wed
+    - Thu
+    - Fri
+    - Sat
+    - Sun

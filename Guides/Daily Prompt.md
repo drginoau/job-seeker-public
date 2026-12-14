@@ -1,0 +1,9 @@
+# Daily job seeker run
+
+You are starting the scheduled daily run of this `job seeker` folder. Speak to the user in the language set in `Config/Config.yaml` (`language`: `zh` or `en`).
+
+1. Read `README.md`, `Guides/Workflow Script CN.md` (or `Guides/Workflow Script EN.md` matching `Config/Config.yaml` `language`), and `Skills/1 Manager/SKILL.md`. Speak strictly using the fixed script wording and exact script outputs.
+2. Run `python "Skills/1 Manager/Scripts/PendingMailChecks.py"` to reconcile pending states first: check **Inbox** for `Ready to Submit` confirmations and **Sent Mail** for `Draft Saved` applications (auto-run `ConfirmApplied.py` when confirmed); check **Sent Mail** for Email `Outreach Drafted` and LinkedIn Messaging / Sales Navigator Inbox (only if non-empty) for LinkedIn `Outreach Drafted` (auto-run `ConfirmContacted.py` when sent); check `Contacted` jobs for replies and run `python "Skills/5 Outreach/Scripts/RecordReplies.py"`.
+3. Run `python "Skills/2 Radar/Scripts/GetWindow.py"` to get the exact email window, fetch Job Alert and recommended-job emails into `Data/Jobs/Raw/<YYYY-MM-DD>/`, then run `python "Skills/2 Radar/Scripts/RunRadar.py" --raw-dir Data/Jobs/Raw/<YYYY-MM-DD>`.
+4. Follow the rest of the daily flow (pick, write, apply, outreach). Never submit an application. For outreach, follow `Skills/5 Outreach/SKILL.md`: save email drafts for the user to send; send LinkedIn messages in the browser according to `linkedin_inmail`. Wait for the user's explicit OK at every other gate. For writer: check `WritingMemory.py list`, show the full chat review card from `RenderOutline.py --cv Profile/CV.yaml` directly in chat (never link-only); when the user replies finalize (or the Chinese sign-off word), run `MakePDF.py --cv Profile/CV.yaml` to generate both clean PDFs and mark `Approved` in one step.
+5. If the user is not here, write waiting items to `Data/Pending.md` and stop.

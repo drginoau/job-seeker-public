@@ -1,0 +1,76 @@
+# Master CV template (Profile/CV.yaml).
+# During init, the assistant extracts your existing Profile/Resume.pdf into this
+# structure and asks you to confirm it. 3 Writer never modifies this master file;
+# for each job, code tailors only Summary, Skills order/bolding, and bullet order
+# within each entry, copying every experience bullet verbatim.
+
+header:
+  name: "Your Full Name"
+  location: "City, State"
+  phone: "+00 000 000 000"
+  email: "you@example.com"
+  links:
+    - "linkedin.com/in/yourprofile"
+
+summary: >-
+  Default professional summary from your master CV. For each job, 3 Writer
+  replaces this paragraph with a tailored 3-4 sentence summary.
+
+# Skills are always rendered directly below Summary in the tailored CV.
+# Optional per-group flags:
+#   no_bold: true              # never bold items in this group
+#   bold_exceptions: ["Tool"]  # items allowed to be bolded even if no_bold is true
+skills:
+  - id: technical
+    label: "Technical Skills"
+    items:
+      - "Skill A"
+      - "Skill B"
+      - "Skill C"
+  - id: tools
+    label: "Tools & Software"
+    items:
+      - "Tool A"
+      - "Tool B"
+  - id: credentials
+    label: "Work Rights & Licences"
+    items:
+      - "Full working rights"
+      - "Full driver licence"
+
+# Sections and entries keep their exact chronological/listed order.
+# Within each entry, 3 Writer may only pin JD-matched bullet numbers (1-based)
+# to the top. Bullet text is never edited or bolded.
+sections:
+  - title: "Experience"
+    entries:
+      - id: exp_1
+        role: "Job Title"
+        organisation: "Company Name"
+        location: "City, State"
+        dates: "Jan 2024 - Present"
+        bullets:
+          - "Key achievement or responsibility with measurable outcome."
+          - "Second key achievement or responsibility."
+          - "Third key achievement or responsibility."
+      - id: exp_2
+        role: "Previous Role"
+        organisation: "Earlier Organisation"
+        location: "City, State"
+        dates: "Jan 2022 - Dec 2023"
+        bullets:
+          - "Relevant project or delivery outcome."
+          - "Collaboration or technical contribution."
+
+  - title: "Education"
+    entries:
+      - id: edu_1
+        role: "Degree Name"
+        organisation: "University Name"
+        location: "City, State"
+        dates: "2018 - 2021"
+        bullets:
+          - "Major, honours, or key academic project."
+
+layout:
+  max_pages: 2

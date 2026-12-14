@@ -1,0 +1,177 @@
+name: Alex Example
+contact: Melbourne | 0400 000 000 | alex.example@example.com
+quirks:
+  contact_x: 186.7
+  nudge:
+    Bachelor of Engineering in Civil Engineering/role: 0.24
+  summary_right: 506.39
+skills_under_summary: true
+split_entries: true
+summary: Graduate civil engineer with infrastructure planning and sample workflow
+  automation. Supported sample local works through feasibility notes, tender packs
+  and site inspections, matching the council's needs in civil infrastructure planning
+  and delivery (Points 1-3 in Harbourline). Skilled in building sample workbooks that
+  can help the council boost productivity while reducing operating costs (Point 1
+  in Northwind). Hold a current Working with Children Check and a full VIC driver
+  licence.
+sections:
+- title: Professional Experience
+  entries:
+  - org: Northwind Construction
+    role: Graduate Engineer
+    dates: Jan 2024 – Jun 2024
+    bullets:
+    - Built a sample Python workbook for practice take-offs that copied marked-up
+      lengths into a sheet, cutting a demo task from about an hour of retyping to
+      a short review pass, and letting one person check two practice packages in an
+      afternoon.
+    - Added sample sheets for a timesheet, a filing checklist, and a client follow-up
+      list used only on internal practice jobs.
+    - Prepared practice estimates, a materials list, and a subcontractor schedule
+      for a fictional depot shed.
+  - org: Example State University
+    metrics: word
+    role: Teaching Assistant
+    dates: Mar 2022 – Jun 2022
+    bullets:
+    - Ran a sample lab intro on timber joints for a class of undergraduate students
+      and marked a short worksheet on how to record a load reading.
+  - org: Harbourline Consulting
+    metrics: word
+    role: Graduate Consultant
+    dates: Jan 2018 – May 2018
+    bullets:
+    - text: Acted as a stand-in client reviewer on two sample multi-storey drawings,
+        checking that the title block, revision, and north point matched the set.
+      highlight: true
+    - text: Drafted a practice feasibility note for a town bypass, listing options,
+        a rough cost band, and the drawings still missing.
+      highlight: true
+    - text: Helped a sample council assemble a tender pack for a water main, including
+        the returnable schedule and a question log.
+      highlight: true
+    - Prepared a practice cost note for a fictional community hall.
+    - Sat in on a sample progress meeting for a footbridge and wrote the minutes,
+      including decisions and the next site date.
+- title: Academic Experience
+  entries:
+  - org: Sample Research Project
+    role: Timber Footbridge Monitoring
+    dates: Aug 2019 – Dec 2022
+    bullets:
+    - Designed a sample timber footbridge deck and logged load readings from a small
+      lab series; built a spreadsheet to chart deflection and wrote a short note on
+      which joint detail moved least.
+    - Fitted a simple curve in a spreadsheet so a practice design table could be read
+      off three load cases.
+    - Proposed a sample fuse panel. When the practice model reached its limit, only
+      that panel was swapped, which shortened the lab reset.
+    - Ran a small frame model in a teaching copy of structural software and checked
+      the hand calc against the model on two load cases.
+    - Wrote a one-page capacity note that matched the lab readings closely enough
+      for a class demo.
+    - Wrote two sample conference abstracts for a student poster session.
+  - org: Master Capstone Project
+    metrics: word
+    role: Sample Indoor Map
+    dates: Jun 2017 – Nov 2017
+    bullets:
+    - Built a sample indoor map for one floor of a teaching building and checked it
+      against a walked route.
+  - org: Bachelor Studio Project
+    metrics: word
+    role: Sample Bridge Model
+    dates: Feb 2015 – Nov 2015
+    bullets:
+    - Drew a sample three-span footbridge in CAD, marked a fictional crack on one
+      pier, and added a short maintenance note that a reviewer could click through.
+- title: Internships
+  entries:
+  - org: Oaklane Homes
+    metrics: word
+    role: Design Intern (Houses)
+    dates: Nov 2016 – Dec 2016
+    bullets:
+    - Measured two sample rooms and updated a practice CAD sheet so the walls matched
+      the tape.
+  - org: Metro Sample Design Office
+    metrics: word
+    role: Design Intern (Road)
+    dates: Jun 2016 – Jul 2016
+    bullets:
+    - Drafted a practice CAD sheet for a short urban road and a bus stop bay.
+  - org: Bridge Sample Group
+    metrics: word
+    role: Design Intern (Bridge)
+    dates: May 2015 – Jun 2015
+    bullets:
+    - Drafted practice CAD sheets and a two-page design note for four sample single-span
+      bridges on a fictional highway.
+  - org: Lakeside Materials Lab
+    metrics: word
+    role: Materials Intern
+    dates: Jun 2014 – Aug 2014
+    bullets:
+    - Logged sample asphalt tests for a class practical and typed the results into
+      a one-page report.
+- title: Education
+  entries:
+  - org: Example State University
+    metrics: word
+    role: Doctor of Philosophy in Civil Engineering
+    dates: Aug 2019 – Dec 2022
+    bullets:
+    - Held a sample postgraduate stipend.
+    - Received a sample faculty commendation for a student poster.
+  - org: Sample Technical College
+    metrics: word
+    role: Master of Engineering in Civil Engineering (Coursework)
+    dates: Feb 2017 – Nov 2018
+    bullets:
+    - Finished the sample coursework with a distinction average.
+    - Received a sample coursework award.
+  - org: Riverbank Institute
+    metrics: word
+    role: Bachelor of Engineering in Civil Engineering
+    dates: Feb 2013 – Nov 2016
+    bullets:
+    - Finished the sample degree with a credit average.
+    - Received a sample merit note in the 2015 teaching year.
+    - Received a sample institute prize for a studio drawing.
+- skills
+- title: Reference
+  text: Available upon request.
+skills:
+  title: Skill
+  lines:
+  - label: Working Rights & Licences
+    items:
+    - '**Full VIC driver licence**'
+    - '**Working with Children Check (WWCC)**'
+    - Full working rights
+    highlight: true
+  - label: Data Analysis
+    items:
+    - MATLAB
+    - Python
+    - VBA (Excel)
+    highlight: true
+  - label: Structural Analysis & Design
+    items:
+    - ABAQUS
+    - LS-DYNA (ANSYS)
+    - MIDAS Civil
+    - SAP2000
+    - Strand7
+    highlight: true
+  - label: Drafting & Modelling
+    items:
+    - 3ds Max
+    - AutoCAD (AutoLISP)
+    - Shapr3D
+    highlight: true
+  - label: Estimating
+    items:
+    - Sample Python take-off workbook (practice workflow for marked-up drawings)
+    highlight: true
+summary_highlight: true

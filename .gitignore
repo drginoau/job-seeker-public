@@ -1,0 +1,19 @@
+# personal data and local config stay out of the repo
+.venv/
+Data/**
+!Data/**/
+!Data/README.md
+!Data/**/README.md
+Config/Config.yaml
+Profile/
+Dist/
+Server/keys.json
+Server/Keys.json
+Server/.mail_config.json
+__pycache__/
+*.pyc
+.DS_Store
+.env
+
+# A user's own Arial files. Not shipped. Set JOB_SEEKER_FONT_DIR or cv_font_dir.
+CV Template/Fonts/

@@ -1,0 +1,10 @@
+# User Cover Letter configuration (Profile/Cover Letter Config.yaml)
+# Populated from Profile/Cover Letter Rules.md during init or whenever rules are updated.
+sign_off_name: ""
+paragraph_refs: false
+closing_rights_sentence: ""
+require_custom_closing: false
+strongest_default:
+  name: ""
+  bullet: ""
+fixed_skills: []
